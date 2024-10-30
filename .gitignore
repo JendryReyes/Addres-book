@@ -1,0 +1,56 @@
+# Archivos de configuración de Visual Studio
+.vs/
+
+# Archivos de ensamblado de dependencias
+*.dll
+*.exe
+*.so
+*.dylib
+*.db
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Carpetas de publicación de compilación
+bin/
+obj/
+
+# Configuraciones y archivos temporales de Visual Studio Code
+.vscode/
+
+# Archivos de paquete de NuGet
+*.nupkg
+*.snupkg
+.nuget/
+
+# Archivos de bloqueo de paquetes
+project.lock.json
+project.fragment.lock.json
+
+# Archivos de configuración de propiedades
+appsettings*.json
+
+# Archivos generados por Rider (IDE alternativa para .NET)
+.idea/
+*.sln.iml
+
+# Archivos de logs y temporales
+*.log
+*.tmp
+*.temp
+.DS_Store
+
+# Archivos de caché de depuración
+*.pdb
+*.mdb
+
+# Archivos de historial y dependencias locales
+*.bak
+*.old
+*.orig
+*.cache
+
+# Excluir configuración del sistema operativo
+Thumbs.db
+desktop.ini
